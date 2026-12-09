@@ -4605,7 +4605,7 @@ def RCX_br_get_team(account_id, key, iv):
 KaWsAr_create_team = RCX_br_create_team
 KaWsAr_create_proto = RCX_br_create_proto
 KaWsAr_create_packet = RCX_br_create_packet
-_KaWsAr_br_prefix = _RCX_br_prefix
+KaWsAr_br_prefix = _RCX_br_prefix
 KaWsAr_join_match = RCX_br_join_match
 KaWsAr_start_match = RCX_br_start_match
 KaWsAr_get_team = RCX_br_get_team
